@@ -2,7 +2,7 @@
 
 ![13 Days to Escape Banner](./assets/hero.svg)
 
-### [**⬇ Open 13 Days to Escape (v2.1.2) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open 13 Days to Escape (v2.1.2) Release Notes & 15-Second Setup Guide (`https://lexantix.ro/r/13-days-to-script`)**](https://lexantix.ro/r/13-days-to-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@
 ## Search Tags & Related Queries
 
 `13 days to script` · `13 days to script pastebin` · `13 days to script keyless` · `13 days to auto farm` · `13 days to script 2026` · `13 days to script no key` · `13 days to script solara` · `13 days to script xeno` · `13 days to gui script` · `13 days to script` · `roblox 13 days to script` · `13 days to v2.1.2`
+
+
+---
+### Search Queries & Indexed Tags
+`13 days to escape script` · `13 days to escape cheat` · `13 days to escape cheats` · `13 days to escape hack` · `13 days to escape executor` · `13 days to escape keyless` · `13 days to escape auto farm` · `13 days to escape esp` · `13 days to escape aimbot` · `13 days to escape mod menu` · `13 days to escape download` · `13 days to escape 2026`
