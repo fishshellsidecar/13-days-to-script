@@ -2,7 +2,7 @@
 
 ![13 Days to Escape Banner](./assets/hero.svg)
 
-### [**⬇ Open 13 Days to Escape (v2.1.2) Release Notes & 15-Second Setup Guide (`https://lexantix.ro/r/13-days-to-script`)**](https://lexantix.ro/r/13-days-to-script)
+### [**⬇ Open 13 Days to Escape (v2.1.2) Release Notes & 15-Second Setup Guide (`https://rateclue.com/r/13-days-to-script`)**](https://rateclue.com/r/13-days-to-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
